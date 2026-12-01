@@ -1,7 +1,7 @@
 /*
 Advent of Code: Day 1 - Part 1
 Author: Dan Shan
-Created: Nov 11, 2026
+Created: Nov 30, 2026
 */
 #include <bits/stdc++.h>
 #include <queue>
