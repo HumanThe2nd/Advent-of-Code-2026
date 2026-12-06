@@ -3,7 +3,7 @@ Advent of Code: Day 5 - Part 2
 Author: Dan Shan
 Created: Dec 5, 2026
 
-Observation: N <= 9 -> O(N^3) passes 
+BFS button presses
 */
 #include <bits/stdc++.h>
 typedef unsigned long long ll;
