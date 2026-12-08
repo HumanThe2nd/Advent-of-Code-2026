@@ -91,7 +91,6 @@ int main() {
         ++row;
     }
 
-    // X's row now reads: X = (rhs x, rhs y)
     int r = pivotRow[col["SHOVEL"]];
     cout << A[r][RHS_X] << ',' << A[r][RHS_Y] << '\n';
 }
