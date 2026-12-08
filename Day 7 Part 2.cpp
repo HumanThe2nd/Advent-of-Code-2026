@@ -8,6 +8,7 @@ Created: Dec 7, 2026
 -   "A is dx,dy from B" -> A - B = (dx, dy)
 -   "A between B and C" -> 2A = B + C
 - Gauss-Jordan elimination to solve all possible variables
+- Retrieve index of "X"
 */
 #include <bits/stdc++.h>
 using namespace std;
@@ -90,7 +91,6 @@ int main() {
         ++row;
     }
 
-    // X's row now reads: X = (rhs x, rhs y)
     int r = pivotRow[col["X"]];
     cout << A[r][RHS_X] << ',' << A[r][RHS_Y] << '\n';
 }
